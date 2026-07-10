@@ -1,0 +1,4 @@
+.venv
+PyWhatKit_DB.txt
+config.json
+jobs.csv
